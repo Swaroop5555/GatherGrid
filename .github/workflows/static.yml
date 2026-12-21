@@ -36,6 +36,8 @@ jobs:
 
       - name: Build React application
         working-directory: frontend
+        env:
+          VITE_API_URL: https://gathergrid-backend-production.up.railway.app
         run: npm run build
 
       - name: Upload frontend build
